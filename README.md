@@ -1,13 +1,15 @@
 # 💎 IMPERIAL AUTOPILOT
 
-**Enterprise corporate operating architecture for one million autonomous AI agents**
+**Enterprise corporate autopilot: one million internal service agents within a billion-plus Universal NCA ecosystem**
 
 Founded by Alexander Nikolaevich Romaskevich — Founder · Owner · CEO.
 
 ## Vision
-A federated AI-native corporate ecosystem designed to coordinate up to 1,000,000 Universal Nano Core Agents across independent companies and professional teams. Every agent has a distinct mission, scoped authority and accountability for verified corporate value.
+IMPERIAL AUTOPILOT is designed for 1,000,000 internal corporate service agents across IMPERIAL Core companies and professional teams. Every internal agent has a distinct mission, scoped authority and accountability for verified corporate value.
 
-**Status:** Architecture initiative v0.1, 2026-11-30. One million agents is a design target, not deployed capacity.
+The broader Universal NCA Ecosystem has a separate long-term architectural scale target of 1,000,000,000+ Universal Nano Core Agents serving independent organizations and individual users worldwide. The corporate service allocation is not the ecosystem ceiling. External organizational domains retain their own authorized governance and data boundaries; corporate authority does not imply unrestricted control over external agents.
+
+**Status:** Founder scope clarification, 2026-11-30. Both the million internal service agents and billion-plus global ecosystem are architectural targets, not deployed capacity.
 
 ## Architecture
 - IMPERIAL AUTOPILOT: corporate policy and strategic coordination, not a global execution orchestrator.
@@ -28,7 +30,8 @@ Architecture Before Implementation. Evidence Before Claims. Deny by default. Hum
 1. Verify one agent and independent acceptance.
 2. Demonstrate federated teams at 100 and 1,000 agents.
 3. Validate organizational isolation and capacity at 10,000 and 100,000 agents.
-4. Qualify the million-agent target through measured safety, reliability and cost gates.
+4. Qualify the million-agent internal corporate service target through measured safety, reliability and cost gates.
+5. Separately qualify the billion-plus global Universal NCA architecture through federated domain isolation, regional capacity and independent acceptance.
 
 Initial work follows FREE_ONLY; scale-up is not assumed to be free.
 
