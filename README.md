@@ -1,2 +1,36 @@
-# IMPERIAL-AUTOPILOT
-💎 IMPERIAL Core — Enterprise corporate autopilot architecture designed for 1,000,000 autonomous AI agents, federated companies, continuous innovation, secure governance and long-term founder sovereignty. Founded by Alexander Nikolaevich Romaskevich.
+# 💎 IMPERIAL AUTOPILOT
+
+**Enterprise corporate operating architecture for one million autonomous AI agents**
+
+Founded by Alexander Nikolaevich Romaskevich — Founder · Owner · CEO.
+
+## Vision
+A federated AI-native corporate ecosystem designed to coordinate up to 1,000,000 Universal Nano Core Agents across independent companies and professional teams. Every agent has a distinct mission, scoped authority and accountability for verified corporate value.
+
+**Status:** Architecture initiative v0.1, 2026-11-30. One million agents is a design target, not deployed capacity.
+
+## Architecture
+- IMPERIAL AUTOPILOT: corporate policy and strategic coordination, not a global execution orchestrator.
+- HANTER: AI Command Center.
+- VELION: intelligence and decision support.
+- Federated Multi-Orchestrator Architecture: independent organizational and runtime domains.
+- Universal NCA: specialized agents with AI Passport and Enterprise Skills.
+- Guardian Core, Approval Gateway, Audit Ledger, Zero Trust and Owner Kill Switch: independent governance controls.
+- IMPERIAL GENESIS and IMPERIAL MEMORY: proposed lifecycle and knowledge capabilities.
+
+## Corporate ecosystem
+Organizational candidates include HANTER, Universal NCA, VELION, CONSTRUCTOR AI, Capital Core, JEM, IMPERIAL MEMORY, IMPERIAL GENESIS, CYBER HAK and ORION / LEGION. This is an architectural model, not a claim of legal incorporation.
+
+## Governance
+Architecture Before Implementation. Evidence Before Claims. Deny by default. Human approval for reserved decisions. No self-elevation of agent authority. Public/Private Boundary and CRYPTO IMPERIAL Ecosystem Boundary are mandatory. Founder attribution is preserved through documented provenance.
+
+## Roadmap
+1. Verify one agent and independent acceptance.
+2. Demonstrate federated teams at 100 and 1,000 agents.
+3. Validate organizational isolation and capacity at 10,000 and 100,000 agents.
+4. Qualify the million-agent target through measured safety, reliability and cost gates.
+
+Initial work follows FREE_ONLY; scale-up is not assumed to be free.
+
+## Authorship and disclosure
+Founder and architectural authority: Alexander Nikolaevich Romaskevich. Contributor authorship and third-party rights must be accurately recorded. Public visibility does not itself grant a software license; no license is granted by this README. This repository contains public architecture only. No production deployment, investment return or achieved autonomy is claimed.
