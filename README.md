@@ -37,3 +37,7 @@ Initial work follows FREE_ONLY; scale-up is not assumed to be free.
 
 ## Authorship and disclosure
 Founder and architectural authority: Alexander Nikolaevich Romaskevich. Contributor authorship and third-party rights must be accurately recorded. Public visibility does not itself grant a software license; no license is granted by this README. This repository contains public architecture only. No production deployment, investment return or achieved autonomy is claimed.
+
+## Official IMPERIAL Core links
+
+[Official IMPERIAL Core website](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/) · [Founder on GitHub](https://github.com/oromaskevic23-cmd) · [IMPERIAL Core on Hugging Face](https://huggingface.co/IMPERIAL-Core)
